@@ -1,0 +1,6 @@
+Feature Configuration,Testing Accuracy (%)
+12 numerical features,46.622516556291394
+22 numerical features,47.019867549668874
+32 numerical features,48.47682119205298
+40 numerical features,47.81456953642384
+One-hot encoding,44.63576158940397

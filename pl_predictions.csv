@@ -1,0 +1,756 @@
+Season,Date,HomeTeam,AwayTeam,FTR,PredictedResult,Correct
+2024/25,2024-08-16,Man United,Fulham,H,H,True
+2024/25,2024-08-17,Arsenal,Wolves,H,H,True
+2024/25,2024-08-17,Everton,Brighton,A,H,False
+2024/25,2024-08-17,Newcastle,Southampton,H,H,True
+2024/25,2024-08-17,Nott'm Forest,Bournemouth,D,H,False
+2024/25,2024-08-17,West Ham,Aston Villa,A,H,False
+2024/25,2024-08-18,Brentford,Crystal Palace,H,A,False
+2024/25,2024-08-18,Chelsea,Man City,A,A,True
+2024/25,2024-08-19,Leicester,Tottenham,D,A,False
+2024/25,2024-08-24,Brighton,Man United,H,A,False
+2024/25,2024-08-24,Crystal Palace,West Ham,A,H,False
+2024/25,2024-08-24,Fulham,Leicester,H,H,True
+2024/25,2024-08-24,Southampton,Nott'm Forest,A,A,True
+2024/25,2024-08-24,Tottenham,Everton,H,H,True
+2024/25,2024-08-24,Aston Villa,Arsenal,A,A,True
+2024/25,2024-08-25,Bournemouth,Newcastle,D,A,False
+2024/25,2024-08-25,Wolves,Chelsea,A,A,True
+2024/25,2024-08-25,Liverpool,Brentford,H,H,True
+2024/25,2024-08-31,Arsenal,Brighton,D,H,False
+2024/25,2024-08-31,Brentford,Southampton,H,H,True
+2024/25,2024-08-31,Everton,Bournemouth,A,A,True
+2024/25,2024-08-31,Leicester,Aston Villa,A,H,False
+2024/25,2024-08-31,Nott'm Forest,Wolves,D,H,False
+2024/25,2024-08-31,West Ham,Man City,A,A,True
+2024/25,2024-09-01,Chelsea,Crystal Palace,D,H,False
+2024/25,2024-09-01,Newcastle,Tottenham,H,H,True
+2024/25,2024-09-01,Man United,Liverpool,A,A,True
+2024/25,2024-09-14,Southampton,Man United,A,A,True
+2024/25,2024-09-14,Crystal Palace,Leicester,D,H,False
+2024/25,2024-09-14,Fulham,West Ham,D,H,False
+2024/25,2024-09-14,Liverpool,Nott'm Forest,A,H,False
+2024/25,2024-09-14,Man City,Brentford,H,H,True
+2024/25,2024-09-14,Aston Villa,Everton,H,H,True
+2024/25,2024-09-14,Bournemouth,Chelsea,A,A,True
+2024/25,2024-09-15,Tottenham,Arsenal,A,H,False
+2024/25,2024-09-15,Wolves,Newcastle,A,A,True
+2024/25,2024-09-21,West Ham,Chelsea,A,A,True
+2024/25,2024-09-21,Aston Villa,Wolves,H,H,True
+2024/25,2024-09-21,Fulham,Newcastle,H,A,False
+2024/25,2024-09-21,Leicester,Everton,D,H,False
+2024/25,2024-09-21,Liverpool,Bournemouth,H,H,True
+2024/25,2024-09-21,Tottenham,Brentford,H,H,True
+2024/25,2024-09-21,Crystal Palace,Man United,D,A,False
+2024/25,2024-09-22,Brighton,Nott'm Forest,D,H,False
+2024/25,2024-09-22,Man City,Arsenal,D,H,False
+2024/25,2024-09-28,Newcastle,Man City,D,A,False
+2024/25,2024-09-28,Arsenal,Leicester,H,H,True
+2024/25,2024-09-28,Brentford,West Ham,D,H,False
+2024/25,2024-09-28,Chelsea,Brighton,H,H,True
+2024/25,2024-09-28,Everton,Crystal Palace,H,A,False
+2024/25,2024-09-28,Nott'm Forest,Fulham,A,H,False
+2024/25,2024-09-28,Wolves,Liverpool,A,A,True
+2024/25,2024-09-29,Ipswich,Aston Villa,D,A,False
+2024/25,2024-09-29,Man United,Tottenham,A,H,False
+2024/25,2024-09-30,Bournemouth,Southampton,H,H,True
+2024/25,2024-10-05,Crystal Palace,Liverpool,A,A,True
+2024/25,2024-10-05,Arsenal,Southampton,H,H,True
+2024/25,2024-10-05,Brentford,Wolves,H,H,True
+2024/25,2024-10-05,Leicester,Bournemouth,H,H,True
+2024/25,2024-10-05,Man City,Fulham,H,H,True
+2024/25,2024-10-05,West Ham,Ipswich,H,H,True
+2024/25,2024-10-05,Everton,Newcastle,D,A,False
+2024/25,2024-10-06,Aston Villa,Man United,D,H,False
+2024/25,2024-10-06,Chelsea,Nott'm Forest,D,H,False
+2024/25,2024-10-06,Brighton,Tottenham,H,A,False
+2024/25,2024-10-19,Tottenham,West Ham,H,H,True
+2024/25,2024-10-19,Fulham,Aston Villa,A,H,False
+2024/25,2024-10-19,Ipswich,Everton,A,H,False
+2024/25,2024-10-19,Man United,Brentford,H,H,True
+2024/25,2024-10-19,Newcastle,Brighton,A,H,False
+2024/25,2024-10-19,Southampton,Leicester,A,H,False
+2024/25,2024-10-19,Bournemouth,Arsenal,H,A,False
+2024/25,2024-10-20,Wolves,Man City,A,A,True
+2024/25,2024-10-20,Liverpool,Chelsea,H,H,True
+2024/25,2024-10-21,Nott'm Forest,Crystal Palace,H,H,True
+2024/25,2024-10-25,Leicester,Nott'm Forest,A,H,False
+2024/25,2024-10-26,Aston Villa,Bournemouth,D,H,False
+2024/25,2024-10-26,Brentford,Ipswich,H,H,True
+2024/25,2024-10-26,Brighton,Wolves,D,H,False
+2024/25,2024-10-26,Man City,Southampton,H,H,True
+2024/25,2024-10-26,Everton,Fulham,D,H,False
+2024/25,2024-10-27,Chelsea,Newcastle,H,H,True
+2024/25,2024-10-27,Crystal Palace,Tottenham,H,A,False
+2024/25,2024-10-27,West Ham,Man United,H,A,False
+2024/25,2024-10-27,Arsenal,Liverpool,D,A,False
+2024/25,2024-11-02,Newcastle,Arsenal,H,A,False
+2024/25,2024-11-02,Bournemouth,Man City,H,A,False
+2024/25,2024-11-02,Ipswich,Leicester,D,A,False
+2024/25,2024-11-02,Liverpool,Brighton,H,H,True
+2024/25,2024-11-02,Nott'm Forest,West Ham,H,H,True
+2024/25,2024-11-02,Southampton,Everton,H,H,True
+2024/25,2024-11-02,Wolves,Crystal Palace,D,A,False
+2024/25,2024-11-03,Tottenham,Aston Villa,H,H,True
+2024/25,2024-11-03,Man United,Chelsea,D,A,False
+2024/25,2024-11-04,Fulham,Brentford,H,H,True
+2024/25,2024-11-09,Brentford,Bournemouth,H,H,True
+2024/25,2024-11-09,Crystal Palace,Fulham,A,H,False
+2024/25,2024-11-09,West Ham,Everton,D,H,False
+2024/25,2024-11-09,Wolves,Southampton,H,H,True
+2024/25,2024-11-09,Brighton,Man City,H,A,False
+2024/25,2024-11-09,Liverpool,Aston Villa,H,H,True
+2024/25,2024-11-10,Man United,Leicester,H,H,True
+2024/25,2024-11-10,Nott'm Forest,Newcastle,A,H,False
+2024/25,2024-11-10,Tottenham,Ipswich,A,H,False
+2024/25,2024-11-10,Chelsea,Arsenal,D,H,False
+2024/25,2024-11-23,Leicester,Chelsea,A,A,True
+2024/25,2024-11-23,Arsenal,Nott'm Forest,H,H,True
+2024/25,2024-11-23,Aston Villa,Crystal Palace,D,H,False
+2024/25,2024-11-23,Bournemouth,Brighton,A,H,False
+2024/25,2024-11-23,Everton,Brentford,D,H,False
+2024/25,2024-11-23,Fulham,Wolves,A,H,False
+2024/25,2024-11-23,Man City,Tottenham,A,H,False
+2024/25,2024-11-24,Southampton,Liverpool,A,A,True
+2024/25,2024-11-24,Ipswich,Man United,D,A,False
+2024/25,2024-11-25,Newcastle,West Ham,A,H,False
+2024/25,2024-11-29,Brighton,Southampton,D,H,False
+2024/25,2024-11-30,Brentford,Leicester,H,H,True
+2024/25,2024-11-30,Crystal Palace,Newcastle,D,H,False
+2024/25,2024-11-30,Nott'm Forest,Ipswich,H,H,True
+2024/25,2024-11-30,Wolves,Bournemouth,A,H,False
+2024/25,2024-11-30,West Ham,Arsenal,A,A,True
+2024/25,2024-12-01,Chelsea,Aston Villa,H,H,True
+2024/25,2024-12-01,Man United,Everton,H,H,True
+2024/25,2024-12-01,Tottenham,Fulham,D,H,False
+2024/25,2024-12-01,Liverpool,Man City,H,H,True
+2024/25,2024-12-03,Ipswich,Crystal Palace,A,A,True
+2024/25,2024-12-03,Leicester,West Ham,H,H,True
+2024/25,2024-12-04,Everton,Wolves,H,H,True
+2024/25,2024-12-04,Man City,Nott'm Forest,H,H,True
+2024/25,2024-12-04,Newcastle,Liverpool,D,A,False
+2024/25,2024-12-04,Southampton,Chelsea,A,A,True
+2024/25,2024-12-04,Arsenal,Man United,H,H,True
+2024/25,2024-12-04,Aston Villa,Brentford,H,H,True
+2024/25,2024-12-05,Fulham,Brighton,H,H,True
+2024/25,2024-12-05,Bournemouth,Tottenham,H,A,False
+2024/25,2024-12-07,Aston Villa,Southampton,H,H,True
+2024/25,2024-12-07,Brentford,Newcastle,H,H,True
+2024/25,2024-12-07,Crystal Palace,Man City,D,A,False
+2024/25,2024-12-07,Man United,Nott'm Forest,A,H,False
+2024/25,2024-12-08,Fulham,Arsenal,D,A,False
+2024/25,2024-12-08,Ipswich,Bournemouth,A,A,True
+2024/25,2024-12-08,Leicester,Brighton,D,H,False
+2024/25,2024-12-08,Tottenham,Chelsea,A,H,False
+2024/25,2024-12-09,West Ham,Wolves,H,H,True
+2024/25,2024-12-14,Arsenal,Everton,D,H,False
+2024/25,2024-12-14,Liverpool,Fulham,D,H,False
+2024/25,2024-12-14,Newcastle,Leicester,H,H,True
+2024/25,2024-12-14,Wolves,Ipswich,A,H,False
+2024/25,2024-12-14,Nott'm Forest,Aston Villa,H,A,False
+2024/25,2024-12-15,Brighton,Crystal Palace,A,H,False
+2024/25,2024-12-15,Man City,Man United,A,H,False
+2024/25,2024-12-15,Chelsea,Brentford,H,H,True
+2024/25,2024-12-15,Southampton,Tottenham,A,A,True
+2024/25,2024-12-16,Bournemouth,West Ham,D,H,False
+2024/25,2024-12-21,Aston Villa,Man City,H,A,False
+2024/25,2024-12-21,Brentford,Nott'm Forest,A,H,False
+2024/25,2024-12-21,Ipswich,Newcastle,A,A,True
+2024/25,2024-12-21,West Ham,Brighton,D,H,False
+2024/25,2024-12-21,Crystal Palace,Arsenal,A,A,True
+2024/25,2024-12-22,Everton,Chelsea,D,A,False
+2024/25,2024-12-22,Fulham,Southampton,D,H,False
+2024/25,2024-12-22,Leicester,Wolves,A,H,False
+2024/25,2024-12-22,Man United,Bournemouth,A,H,False
+2024/25,2024-12-22,Tottenham,Liverpool,A,H,False
+2024/25,2024-12-26,Man City,Everton,D,H,False
+2024/25,2024-12-26,Bournemouth,Crystal Palace,D,H,False
+2024/25,2024-12-26,Chelsea,Fulham,A,H,False
+2024/25,2024-12-26,Newcastle,Aston Villa,H,H,True
+2024/25,2024-12-26,Nott'm Forest,Tottenham,H,A,False
+2024/25,2024-12-26,Southampton,West Ham,A,A,True
+2024/25,2024-12-26,Wolves,Man United,H,A,False
+2024/25,2024-12-26,Liverpool,Leicester,H,H,True
+2024/25,2024-12-27,Brighton,Brentford,D,H,False
+2024/25,2024-12-27,Arsenal,Ipswich,H,H,True
+2024/25,2024-12-29,Leicester,Man City,A,A,True
+2024/25,2024-12-29,Crystal Palace,Southampton,H,H,True
+2024/25,2024-12-29,Everton,Nott'm Forest,A,H,False
+2024/25,2024-12-29,Fulham,Bournemouth,D,A,False
+2024/25,2024-12-29,Tottenham,Wolves,D,H,False
+2024/25,2024-12-29,West Ham,Liverpool,A,A,True
+2024/25,2024-12-30,Aston Villa,Brighton,D,H,False
+2024/25,2024-12-30,Ipswich,Chelsea,H,A,False
+2024/25,2024-12-30,Man United,Newcastle,A,H,False
+2024/25,2025-01-01,Brentford,Arsenal,A,A,True
+2024/25,2025-01-04,Tottenham,Newcastle,A,H,False
+2024/25,2025-01-04,Aston Villa,Leicester,H,H,True
+2024/25,2025-01-04,Bournemouth,Everton,H,H,True
+2024/25,2025-01-04,Crystal Palace,Chelsea,D,A,False
+2024/25,2025-01-04,Man City,West Ham,H,H,True
+2024/25,2025-01-04,Southampton,Brentford,A,A,True
+2024/25,2025-01-04,Brighton,Arsenal,D,A,False
+2024/25,2025-01-05,Fulham,Ipswich,D,H,False
+2024/25,2025-01-05,Liverpool,Man United,D,H,False
+2024/25,2025-01-06,Wolves,Nott'm Forest,A,H,False
+2024/25,2025-01-14,Brentford,Man City,D,A,False
+2024/25,2025-01-14,Chelsea,Bournemouth,D,H,False
+2024/25,2025-01-14,West Ham,Fulham,H,H,True
+2024/25,2025-01-14,Nott'm Forest,Liverpool,D,A,False
+2024/25,2025-01-15,Everton,Aston Villa,A,H,False
+2024/25,2025-01-15,Leicester,Crystal Palace,A,A,True
+2024/25,2025-01-15,Newcastle,Wolves,H,H,True
+2024/25,2025-01-15,Arsenal,Tottenham,H,H,True
+2024/25,2025-01-16,Ipswich,Brighton,A,A,True
+2024/25,2025-01-16,Man United,Southampton,H,H,True
+2024/25,2025-01-18,Newcastle,Bournemouth,A,H,False
+2024/25,2025-01-18,Brentford,Liverpool,A,A,True
+2024/25,2025-01-18,Leicester,Fulham,A,A,True
+2024/25,2025-01-18,West Ham,Crystal Palace,A,D,False
+2024/25,2025-01-18,Arsenal,Aston Villa,D,H,False
+2024/25,2025-01-19,Everton,Tottenham,H,A,False
+2024/25,2025-01-19,Man United,Brighton,A,H,False
+2024/25,2025-01-19,Nott'm Forest,Southampton,H,H,True
+2024/25,2025-01-19,Ipswich,Man City,A,A,True
+2024/25,2025-01-20,Chelsea,Wolves,H,H,True
+2024/25,2025-01-25,Bournemouth,Nott'm Forest,H,H,True
+2024/25,2025-01-25,Brighton,Everton,A,H,False
+2024/25,2025-01-25,Liverpool,Ipswich,H,H,True
+2024/25,2025-01-25,Southampton,Newcastle,A,A,True
+2024/25,2025-01-25,Wolves,Arsenal,A,A,True
+2024/25,2025-01-25,Man City,Chelsea,H,H,True
+2024/25,2025-01-26,Crystal Palace,Brentford,A,H,False
+2024/25,2025-01-26,Tottenham,Leicester,A,H,False
+2024/25,2025-01-26,Aston Villa,West Ham,D,H,False
+2024/25,2025-01-26,Fulham,Man United,A,H,False
+2024/25,2025-02-01,Nott'm Forest,Brighton,H,H,True
+2024/25,2025-02-01,Bournemouth,Liverpool,A,A,True
+2024/25,2025-02-01,Everton,Leicester,H,H,True
+2024/25,2025-02-01,Ipswich,Southampton,A,A,True
+2024/25,2025-02-01,Newcastle,Fulham,A,H,False
+2024/25,2025-02-01,Wolves,Aston Villa,H,H,True
+2024/25,2025-02-02,Brentford,Tottenham,A,H,False
+2024/25,2025-02-02,Man United,Crystal Palace,A,H,False
+2024/25,2025-02-02,Arsenal,Man City,H,A,False
+2024/25,2025-02-03,Chelsea,West Ham,H,H,True
+2024/25,2025-02-12,Everton,Liverpool,D,A,False
+2024/25,2025-02-14,Brighton,Chelsea,H,H,True
+2024/25,2025-02-15,Leicester,Arsenal,A,A,True
+2024/25,2025-02-15,Aston Villa,Ipswich,D,H,False
+2024/25,2025-02-15,Fulham,Nott'm Forest,H,H,True
+2024/25,2025-02-15,Man City,Newcastle,H,H,True
+2024/25,2025-02-15,Southampton,Bournemouth,A,A,True
+2024/25,2025-02-15,West Ham,Brentford,A,A,True
+2024/25,2025-02-15,Crystal Palace,Everton,A,H,False
+2024/25,2025-02-16,Liverpool,Wolves,H,H,True
+2024/25,2025-02-16,Tottenham,Man United,H,H,True
+2024/25,2025-02-19,Aston Villa,Liverpool,D,A,False
+2024/25,2025-02-21,Leicester,Brentford,A,A,True
+2024/25,2025-02-22,Everton,Man United,D,H,False
+2024/25,2025-02-22,Arsenal,West Ham,A,H,False
+2024/25,2025-02-22,Bournemouth,Wolves,A,H,False
+2024/25,2025-02-22,Fulham,Crystal Palace,A,A,True
+2024/25,2025-02-22,Ipswich,Tottenham,A,A,True
+2024/25,2025-02-22,Southampton,Brighton,A,A,True
+2024/25,2025-02-22,Aston Villa,Chelsea,H,H,True
+2024/25,2025-02-23,Newcastle,Nott'm Forest,H,H,True
+2024/25,2025-02-23,Man City,Liverpool,A,H,False
+2024/25,2025-02-25,Brighton,Bournemouth,H,A,False
+2024/25,2025-02-25,Crystal Palace,Aston Villa,H,H,True
+2024/25,2025-02-25,Wolves,Fulham,A,H,False
+2024/25,2025-02-25,Chelsea,Southampton,H,H,True
+2024/25,2025-02-26,Brentford,Everton,D,H,False
+2024/25,2025-02-26,Man United,Ipswich,H,H,True
+2024/25,2025-02-26,Nott'm Forest,Arsenal,D,A,False
+2024/25,2025-02-26,Tottenham,Man City,A,A,True
+2024/25,2025-02-26,Liverpool,Newcastle,H,H,True
+2024/25,2025-02-27,West Ham,Leicester,H,H,True
+2024/25,2025-03-08,Nott'm Forest,Man City,H,A,False
+2024/25,2025-03-08,Brighton,Fulham,H,H,True
+2024/25,2025-03-08,Crystal Palace,Ipswich,H,H,True
+2024/25,2025-03-08,Liverpool,Southampton,H,H,True
+2024/25,2025-03-08,Brentford,Aston Villa,A,H,False
+2024/25,2025-03-08,Wolves,Everton,D,H,False
+2024/25,2025-03-09,Chelsea,Leicester,H,H,True
+2024/25,2025-03-09,Tottenham,Bournemouth,D,H,False
+2024/25,2025-03-09,Man United,Arsenal,D,A,False
+2024/25,2025-03-10,West Ham,Newcastle,A,H,False
+2024/25,2025-03-15,Everton,West Ham,D,H,False
+2024/25,2025-03-15,Ipswich,Nott'm Forest,A,A,True
+2024/25,2025-03-15,Man City,Brighton,D,H,False
+2024/25,2025-03-15,Southampton,Wolves,A,A,True
+2024/25,2025-03-15,Bournemouth,Brentford,A,H,False
+2024/25,2025-03-16,Arsenal,Chelsea,H,H,True
+2024/25,2025-03-16,Fulham,Tottenham,H,A,False
+2024/25,2025-03-16,Leicester,Man United,A,A,True
+2024/25,2025-04-01,Arsenal,Fulham,H,H,True
+2024/25,2025-04-01,Wolves,West Ham,H,H,True
+2024/25,2025-04-01,Nott'm Forest,Man United,H,H,True
+2024/25,2025-04-02,Bournemouth,Ipswich,A,H,False
+2024/25,2025-04-02,Brighton,Aston Villa,A,H,False
+2024/25,2025-04-02,Man City,Leicester,H,H,True
+2024/25,2025-04-02,Newcastle,Brentford,H,A,False
+2024/25,2025-04-02,Southampton,Crystal Palace,D,A,False
+2024/25,2025-04-02,Liverpool,Everton,H,H,True
+2024/25,2025-04-03,Chelsea,Tottenham,H,H,True
+2024/25,2025-04-05,Everton,Arsenal,D,H,False
+2024/25,2025-04-05,Crystal Palace,Brighton,H,H,True
+2024/25,2025-04-05,Ipswich,Wolves,A,A,True
+2024/25,2025-04-05,West Ham,Bournemouth,D,A,False
+2024/25,2025-04-05,Aston Villa,Nott'm Forest,H,H,True
+2024/25,2025-04-06,Brentford,Chelsea,D,A,False
+2024/25,2025-04-06,Fulham,Liverpool,H,A,False
+2024/25,2025-04-06,Tottenham,Southampton,H,H,True
+2024/25,2025-04-06,Man United,Man City,D,A,False
+2024/25,2025-04-07,Leicester,Newcastle,A,A,True
+2024/25,2025-04-12,Man City,Crystal Palace,H,H,True
+2024/25,2025-04-12,Brighton,Leicester,D,H,False
+2024/25,2025-04-12,Nott'm Forest,Everton,A,H,False
+2024/25,2025-04-12,Southampton,Aston Villa,A,A,True
+2024/25,2025-04-12,Arsenal,Brentford,D,H,False
+2024/25,2025-04-13,Chelsea,Ipswich,D,H,False
+2024/25,2025-04-13,Liverpool,West Ham,H,H,True
+2024/25,2025-04-13,Wolves,Tottenham,H,A,False
+2024/25,2025-04-13,Newcastle,Man United,H,H,True
+2024/25,2025-04-14,Bournemouth,Fulham,H,H,True
+2024/25,2025-04-16,Newcastle,Crystal Palace,H,H,True
+2024/25,2025-04-19,Brentford,Brighton,H,H,True
+2024/25,2025-04-19,Crystal Palace,Bournemouth,D,A,False
+2024/25,2025-04-19,Everton,Man City,A,A,True
+2024/25,2025-04-19,West Ham,Southampton,D,H,False
+2024/25,2025-04-19,Aston Villa,Newcastle,H,H,True
+2024/25,2025-04-20,Fulham,Chelsea,A,A,True
+2024/25,2025-04-20,Ipswich,Arsenal,A,A,True
+2024/25,2025-04-20,Man United,Wolves,A,H,False
+2024/25,2025-04-20,Leicester,Liverpool,A,A,True
+2024/25,2025-04-21,Tottenham,Nott'm Forest,A,H,False
+2024/25,2025-04-22,Man City,Aston Villa,H,H,True
+2024/25,2025-04-23,Arsenal,Crystal Palace,D,H,False
+2024/25,2025-04-26,Chelsea,Everton,H,H,True
+2024/25,2025-04-26,Brighton,West Ham,H,H,True
+2024/25,2025-04-26,Newcastle,Ipswich,H,H,True
+2024/25,2025-04-26,Southampton,Fulham,A,A,True
+2024/25,2025-04-26,Wolves,Leicester,H,H,True
+2024/25,2025-04-27,Bournemouth,Man United,D,A,False
+2024/25,2025-04-27,Liverpool,Tottenham,H,H,True
+2024/25,2025-05-01,Nott'm Forest,Brentford,A,H,False
+2024/25,2025-05-02,Man City,Wolves,H,H,True
+2024/25,2025-05-03,Aston Villa,Fulham,H,H,True
+2024/25,2025-05-03,Everton,Ipswich,D,H,False
+2024/25,2025-05-03,Leicester,Southampton,H,H,True
+2024/25,2025-05-03,Arsenal,Bournemouth,A,H,False
+2024/25,2025-05-04,Brentford,Man United,H,A,False
+2024/25,2025-05-04,Brighton,Newcastle,D,H,False
+2024/25,2025-05-04,West Ham,Tottenham,D,A,False
+2024/25,2025-05-04,Chelsea,Liverpool,H,H,True
+2024/25,2025-05-05,Crystal Palace,Nott'm Forest,D,D,True
+2024/25,2025-05-10,Fulham,Everton,A,A,True
+2024/25,2025-05-10,Ipswich,Brentford,A,A,True
+2024/25,2025-05-10,Southampton,Man City,D,A,False
+2024/25,2025-05-10,Wolves,Brighton,A,H,False
+2024/25,2025-05-10,Bournemouth,Aston Villa,A,A,True
+2024/25,2025-05-11,Newcastle,Chelsea,H,A,False
+2024/25,2025-05-11,Man United,West Ham,A,H,False
+2024/25,2025-05-11,Nott'm Forest,Leicester,D,H,False
+2024/25,2025-05-11,Tottenham,Crystal Palace,A,H,False
+2024/25,2025-05-11,Liverpool,Arsenal,D,H,False
+2024/25,2025-05-16,Aston Villa,Tottenham,H,H,True
+2024/25,2025-05-16,Chelsea,Man United,H,H,True
+2024/25,2025-05-18,Everton,Southampton,H,H,True
+2024/25,2025-05-18,West Ham,Nott'm Forest,A,H,False
+2024/25,2025-05-18,Brentford,Fulham,A,H,False
+2024/25,2025-05-18,Leicester,Ipswich,H,H,True
+2024/25,2025-05-18,Arsenal,Newcastle,H,H,True
+2024/25,2025-05-19,Brighton,Liverpool,H,A,False
+2024/25,2025-05-20,Crystal Palace,Wolves,H,H,True
+2024/25,2025-05-20,Man City,Bournemouth,H,H,True
+2024/25,2025-05-25,Bournemouth,Leicester,H,H,True
+2024/25,2025-05-25,Fulham,Man City,A,A,True
+2024/25,2025-05-25,Ipswich,West Ham,A,A,True
+2024/25,2025-05-25,Liverpool,Crystal Palace,D,H,False
+2024/25,2025-05-25,Man United,Aston Villa,H,A,False
+2024/25,2025-05-25,Newcastle,Everton,A,H,False
+2024/25,2025-05-25,Nott'm Forest,Chelsea,A,A,True
+2024/25,2025-05-25,Southampton,Arsenal,A,A,True
+2024/25,2025-05-25,Tottenham,Brighton,A,H,False
+2024/25,2025-05-25,Wolves,Brentford,D,A,False
+2025/26,2025-08-15,Liverpool,Bournemouth,H,H,True
+2025/26,2025-08-16,Aston Villa,Newcastle,D,A,False
+2025/26,2025-08-16,Brighton,Fulham,D,H,False
+2025/26,2025-08-16,Sunderland,West Ham,H,A,False
+2025/26,2025-08-16,Tottenham,Burnley,H,H,True
+2025/26,2025-08-16,Wolves,Man City,A,A,True
+2025/26,2025-08-17,Chelsea,Crystal Palace,D,H,False
+2025/26,2025-08-17,Nott'm Forest,Brentford,H,A,False
+2025/26,2025-08-17,Man United,Arsenal,A,H,False
+2025/26,2025-08-18,Leeds,Everton,H,A,False
+2025/26,2025-08-22,West Ham,Chelsea,A,A,True
+2025/26,2025-08-23,Man City,Tottenham,A,H,False
+2025/26,2025-08-23,Bournemouth,Wolves,H,H,True
+2025/26,2025-08-23,Brentford,Aston Villa,H,H,True
+2025/26,2025-08-23,Burnley,Sunderland,H,H,True
+2025/26,2025-08-23,Arsenal,Leeds,H,H,True
+2025/26,2025-08-24,Crystal Palace,Nott'm Forest,D,H,False
+2025/26,2025-08-24,Everton,Brighton,H,H,True
+2025/26,2025-08-24,Fulham,Man United,D,A,False
+2025/26,2025-08-25,Newcastle,Liverpool,A,H,False
+2025/26,2025-08-30,Chelsea,Fulham,H,H,True
+2025/26,2025-08-30,Man United,Burnley,H,H,True
+2025/26,2025-08-30,Sunderland,Brentford,H,A,False
+2025/26,2025-08-30,Tottenham,Bournemouth,A,H,False
+2025/26,2025-08-30,Wolves,Everton,A,A,True
+2025/26,2025-08-30,Leeds,Newcastle,D,A,False
+2025/26,2025-08-31,Brighton,Man City,H,A,False
+2025/26,2025-08-31,Nott'm Forest,West Ham,A,H,False
+2025/26,2025-08-31,Liverpool,Arsenal,H,H,True
+2025/26,2025-08-31,Aston Villa,Crystal Palace,A,H,False
+2025/26,2025-09-13,Arsenal,Nott'm Forest,H,H,True
+2025/26,2025-09-13,Bournemouth,Brighton,H,A,False
+2025/26,2025-09-13,Crystal Palace,Sunderland,D,H,False
+2025/26,2025-09-13,Everton,Aston Villa,D,A,False
+2025/26,2025-09-13,Fulham,Leeds,H,H,True
+2025/26,2025-09-13,Newcastle,Wolves,H,H,True
+2025/26,2025-09-13,West Ham,Tottenham,A,H,False
+2025/26,2025-09-13,Brentford,Chelsea,D,A,False
+2025/26,2025-09-14,Burnley,Liverpool,A,A,True
+2025/26,2025-09-14,Man City,Man United,H,H,True
+2025/26,2025-09-20,Liverpool,Everton,H,H,True
+2025/26,2025-09-20,Brighton,Tottenham,D,H,False
+2025/26,2025-09-20,Burnley,Nott'm Forest,D,H,False
+2025/26,2025-09-20,West Ham,Crystal Palace,A,D,False
+2025/26,2025-09-20,Wolves,Leeds,A,H,False
+2025/26,2025-09-20,Man United,Chelsea,H,H,True
+2025/26,2025-09-20,Fulham,Brentford,H,A,False
+2025/26,2025-09-21,Bournemouth,Newcastle,D,H,False
+2025/26,2025-09-21,Sunderland,Aston Villa,D,A,False
+2025/26,2025-09-21,Arsenal,Man City,D,H,False
+2025/26,2025-09-27,Brentford,Man United,H,H,True
+2025/26,2025-09-27,Chelsea,Brighton,A,H,False
+2025/26,2025-09-27,Crystal Palace,Liverpool,H,H,True
+2025/26,2025-09-27,Leeds,Bournemouth,D,D,True
+2025/26,2025-09-27,Man City,Burnley,H,H,True
+2025/26,2025-09-27,Nott'm Forest,Sunderland,A,H,False
+2025/26,2025-09-27,Tottenham,Wolves,D,H,False
+2025/26,2025-09-28,Aston Villa,Fulham,H,H,True
+2025/26,2025-09-28,Newcastle,Arsenal,A,A,True
+2025/26,2025-09-29,Everton,West Ham,D,H,False
+2025/26,2025-10-03,Bournemouth,Fulham,H,H,True
+2025/26,2025-10-04,Leeds,Tottenham,A,A,True
+2025/26,2025-10-04,Arsenal,West Ham,H,H,True
+2025/26,2025-10-04,Man United,Sunderland,H,H,True
+2025/26,2025-10-04,Chelsea,Liverpool,H,H,True
+2025/26,2025-10-05,Aston Villa,Burnley,H,H,True
+2025/26,2025-10-05,Everton,Crystal Palace,H,A,False
+2025/26,2025-10-05,Newcastle,Nott'm Forest,H,H,True
+2025/26,2025-10-05,Wolves,Brighton,D,A,False
+2025/26,2025-10-05,Brentford,Man City,A,A,True
+2025/26,2025-10-18,Nott'm Forest,Chelsea,A,A,True
+2025/26,2025-10-18,Brighton,Newcastle,H,H,True
+2025/26,2025-10-18,Burnley,Leeds,H,A,False
+2025/26,2025-10-18,Crystal Palace,Bournemouth,D,H,False
+2025/26,2025-10-18,Man City,Everton,H,H,True
+2025/26,2025-10-18,Sunderland,Wolves,H,A,False
+2025/26,2025-10-18,Fulham,Arsenal,A,A,True
+2025/26,2025-10-19,Tottenham,Aston Villa,A,H,False
+2025/26,2025-10-19,Liverpool,Man United,A,H,False
+2025/26,2025-10-20,West Ham,Brentford,A,H,False
+2025/26,2025-10-24,Leeds,West Ham,H,H,True
+2025/26,2025-10-25,Chelsea,Sunderland,A,H,False
+2025/26,2025-10-25,Newcastle,Fulham,H,H,True
+2025/26,2025-10-25,Man United,Brighton,H,H,True
+2025/26,2025-10-25,Brentford,Liverpool,H,A,False
+2025/26,2025-10-26,Arsenal,Crystal Palace,H,H,True
+2025/26,2025-10-26,Aston Villa,Man City,H,A,False
+2025/26,2025-10-26,Bournemouth,Nott'm Forest,H,H,True
+2025/26,2025-10-26,Wolves,Burnley,A,H,False
+2025/26,2025-10-26,Everton,Tottenham,A,H,False
+2025/26,2025-11-01,Brighton,Leeds,H,H,True
+2025/26,2025-11-01,Burnley,Arsenal,A,A,True
+2025/26,2025-11-01,Crystal Palace,Brentford,H,H,True
+2025/26,2025-11-01,Fulham,Wolves,H,H,True
+2025/26,2025-11-01,Nott'm Forest,Man United,D,A,False
+2025/26,2025-11-01,Tottenham,Chelsea,A,A,True
+2025/26,2025-11-01,Liverpool,Aston Villa,H,H,True
+2025/26,2025-11-02,West Ham,Newcastle,H,A,False
+2025/26,2025-11-02,Man City,Bournemouth,H,H,True
+2025/26,2025-11-03,Sunderland,Everton,D,A,False
+2025/26,2025-11-08,Tottenham,Man United,D,H,False
+2025/26,2025-11-08,Everton,Fulham,H,H,True
+2025/26,2025-11-08,West Ham,Burnley,H,H,True
+2025/26,2025-11-08,Sunderland,Arsenal,D,A,False
+2025/26,2025-11-08,Chelsea,Wolves,H,H,True
+2025/26,2025-11-09,Aston Villa,Bournemouth,H,H,True
+2025/26,2025-11-09,Brentford,Newcastle,H,H,True
+2025/26,2025-11-09,Crystal Palace,Brighton,D,H,False
+2025/26,2025-11-09,Nott'm Forest,Leeds,H,H,True
+2025/26,2025-11-09,Man City,Liverpool,H,H,True
+2025/26,2025-11-22,Burnley,Chelsea,A,A,True
+2025/26,2025-11-22,Bournemouth,West Ham,D,H,False
+2025/26,2025-11-22,Brighton,Brentford,H,H,True
+2025/26,2025-11-22,Fulham,Sunderland,H,H,True
+2025/26,2025-11-22,Liverpool,Nott'm Forest,A,H,False
+2025/26,2025-11-22,Wolves,Crystal Palace,A,A,True
+2025/26,2025-11-22,Newcastle,Man City,H,A,False
+2025/26,2025-11-23,Leeds,Aston Villa,A,A,True
+2025/26,2025-11-23,Arsenal,Tottenham,H,H,True
+2025/26,2025-11-24,Man United,Everton,A,H,False
+2025/26,2025-11-29,Brentford,Burnley,H,H,True
+2025/26,2025-11-29,Man City,Leeds,H,H,True
+2025/26,2025-11-29,Sunderland,Bournemouth,H,A,False
+2025/26,2025-11-29,Everton,Newcastle,A,H,False
+2025/26,2025-11-29,Tottenham,Fulham,A,H,False
+2025/26,2025-11-30,Crystal Palace,Man United,A,H,False
+2025/26,2025-11-30,Aston Villa,Wolves,H,H,True
+2025/26,2025-11-30,Nott'm Forest,Brighton,A,A,True
+2025/26,2025-11-30,West Ham,Liverpool,A,A,True
+2025/26,2025-11-30,Chelsea,Arsenal,D,H,False
+2025/26,2025-12-02,Bournemouth,Everton,A,H,False
+2025/26,2025-12-02,Fulham,Man City,A,A,True
+2025/26,2025-12-02,Newcastle,Tottenham,D,H,False
+2025/26,2025-12-03,Arsenal,Brentford,H,H,True
+2025/26,2025-12-03,Brighton,Aston Villa,A,H,False
+2025/26,2025-12-03,Burnley,Crystal Palace,A,A,True
+2025/26,2025-12-03,Wolves,Nott'm Forest,A,A,True
+2025/26,2025-12-03,Leeds,Chelsea,H,A,False
+2025/26,2025-12-03,Liverpool,Sunderland,D,H,False
+2025/26,2025-12-04,Man United,West Ham,D,H,False
+2025/26,2025-12-06,Aston Villa,Arsenal,H,A,False
+2025/26,2025-12-06,Bournemouth,Chelsea,D,A,False
+2025/26,2025-12-06,Everton,Nott'm Forest,H,H,True
+2025/26,2025-12-06,Man City,Sunderland,H,H,True
+2025/26,2025-12-06,Newcastle,Burnley,H,H,True
+2025/26,2025-12-06,Tottenham,Brentford,H,H,True
+2025/26,2025-12-06,Leeds,Liverpool,D,A,False
+2025/26,2025-12-07,Brighton,West Ham,D,H,False
+2025/26,2025-12-07,Fulham,Crystal Palace,A,H,False
+2025/26,2025-12-08,Wolves,Man United,A,A,True
+2025/26,2025-12-13,Chelsea,Everton,H,H,True
+2025/26,2025-12-13,Liverpool,Brighton,H,H,True
+2025/26,2025-12-13,Burnley,Fulham,A,A,True
+2025/26,2025-12-13,Arsenal,Wolves,H,H,True
+2025/26,2025-12-14,Crystal Palace,Man City,A,A,True
+2025/26,2025-12-14,Nott'm Forest,Tottenham,H,H,True
+2025/26,2025-12-14,Sunderland,Newcastle,H,A,False
+2025/26,2025-12-14,West Ham,Aston Villa,A,A,True
+2025/26,2025-12-14,Brentford,Leeds,D,H,False
+2025/26,2025-12-15,Man United,Bournemouth,D,H,False
+2025/26,2025-12-20,Newcastle,Chelsea,D,H,False
+2025/26,2025-12-20,Bournemouth,Burnley,D,H,False
+2025/26,2025-12-20,Brighton,Sunderland,D,H,False
+2025/26,2025-12-20,Man City,West Ham,H,H,True
+2025/26,2025-12-20,Wolves,Brentford,A,A,True
+2025/26,2025-12-20,Tottenham,Liverpool,A,H,False
+2025/26,2025-12-20,Everton,Arsenal,A,A,True
+2025/26,2025-12-20,Leeds,Crystal Palace,H,H,True
+2025/26,2025-12-21,Aston Villa,Man United,H,A,False
+2025/26,2025-12-22,Fulham,Nott'm Forest,H,H,True
+2025/26,2025-12-26,Man United,Newcastle,H,H,True
+2025/26,2025-12-27,Nott'm Forest,Man City,A,A,True
+2025/26,2025-12-27,Arsenal,Brighton,H,H,True
+2025/26,2025-12-27,Brentford,Bournemouth,H,H,True
+2025/26,2025-12-27,Burnley,Everton,D,H,False
+2025/26,2025-12-27,Liverpool,Wolves,H,H,True
+2025/26,2025-12-27,West Ham,Fulham,A,H,False
+2025/26,2025-12-27,Chelsea,Aston Villa,A,H,False
+2025/26,2025-12-28,Sunderland,Leeds,D,H,False
+2025/26,2025-12-28,Crystal Palace,Tottenham,A,H,False
+2025/26,2025-12-30,Burnley,Newcastle,A,A,True
+2025/26,2025-12-30,Chelsea,Bournemouth,D,H,False
+2025/26,2025-12-30,Nott'm Forest,Everton,A,H,False
+2025/26,2025-12-30,West Ham,Brighton,D,H,False
+2025/26,2025-12-30,Arsenal,Aston Villa,H,H,True
+2025/26,2025-12-30,Man United,Wolves,D,H,False
+2025/26,2026-01-01,Crystal Palace,Fulham,D,A,False
+2025/26,2026-01-01,Liverpool,Leeds,D,H,False
+2025/26,2026-01-01,Brentford,Tottenham,D,H,False
+2025/26,2026-01-01,Sunderland,Man City,D,A,False
+2025/26,2026-01-03,Aston Villa,Nott'm Forest,H,H,True
+2025/26,2026-01-03,Brighton,Burnley,H,H,True
+2025/26,2026-01-03,Wolves,West Ham,H,A,False
+2025/26,2026-01-03,Bournemouth,Arsenal,A,A,True
+2025/26,2026-01-04,Leeds,Man United,D,A,False
+2025/26,2026-01-04,Everton,Brentford,A,H,False
+2025/26,2026-01-04,Newcastle,Crystal Palace,H,H,True
+2025/26,2026-01-04,Tottenham,Sunderland,D,H,False
+2025/26,2026-01-04,Fulham,Liverpool,D,A,False
+2025/26,2026-01-04,Man City,Chelsea,D,H,False
+2025/26,2026-01-06,West Ham,Nott'm Forest,A,A,True
+2025/26,2026-01-07,Bournemouth,Tottenham,H,H,True
+2025/26,2026-01-07,Brentford,Sunderland,H,H,True
+2025/26,2026-01-07,Crystal Palace,Aston Villa,D,A,False
+2025/26,2026-01-07,Everton,Wolves,D,H,False
+2025/26,2026-01-07,Fulham,Chelsea,H,A,False
+2025/26,2026-01-07,Man City,Brighton,D,H,False
+2025/26,2026-01-07,Burnley,Man United,D,A,False
+2025/26,2026-01-07,Newcastle,Leeds,H,H,True
+2025/26,2026-01-08,Arsenal,Liverpool,D,H,False
+2025/26,2026-01-17,Man United,Man City,H,H,True
+2025/26,2026-01-17,Chelsea,Brentford,H,H,True
+2025/26,2026-01-17,Leeds,Fulham,H,H,True
+2025/26,2026-01-17,Liverpool,Burnley,D,H,False
+2025/26,2026-01-17,Sunderland,Crystal Palace,H,H,True
+2025/26,2026-01-17,Tottenham,West Ham,A,H,False
+2025/26,2026-01-17,Nott'm Forest,Arsenal,D,A,False
+2025/26,2026-01-18,Wolves,Newcastle,D,A,False
+2025/26,2026-01-18,Aston Villa,Everton,A,H,False
+2025/26,2026-01-19,Brighton,Bournemouth,D,H,False
+2025/26,2026-01-24,West Ham,Sunderland,H,H,True
+2025/26,2026-01-24,Burnley,Tottenham,D,A,False
+2025/26,2026-01-24,Fulham,Brighton,H,H,True
+2025/26,2026-01-24,Man City,Wolves,H,H,True
+2025/26,2026-01-24,Bournemouth,Liverpool,H,A,False
+2025/26,2026-01-25,Brentford,Nott'm Forest,A,H,False
+2025/26,2026-01-25,Crystal Palace,Chelsea,A,A,True
+2025/26,2026-01-25,Newcastle,Aston Villa,A,H,False
+2025/26,2026-01-25,Arsenal,Man United,A,H,False
+2025/26,2026-01-26,Everton,Leeds,D,H,False
+2025/26,2026-01-31,Brighton,Everton,D,H,False
+2025/26,2026-01-31,Leeds,Arsenal,A,H,False
+2025/26,2026-01-31,Wolves,Bournemouth,A,H,False
+2025/26,2026-01-31,Chelsea,West Ham,H,H,True
+2025/26,2026-01-31,Liverpool,Newcastle,H,H,True
+2025/26,2026-02-01,Aston Villa,Brentford,A,H,False
+2025/26,2026-02-01,Man United,Fulham,H,H,True
+2025/26,2026-02-01,Nott'm Forest,Crystal Palace,D,H,False
+2025/26,2026-02-01,Tottenham,Man City,D,A,False
+2025/26,2026-02-02,Sunderland,Burnley,H,H,True
+2025/26,2026-02-06,Leeds,Nott'm Forest,H,H,True
+2025/26,2026-02-07,Man United,Tottenham,H,H,True
+2025/26,2026-02-07,Arsenal,Sunderland,H,H,True
+2025/26,2026-02-07,Bournemouth,Aston Villa,D,H,False
+2025/26,2026-02-07,Burnley,West Ham,A,H,False
+2025/26,2026-02-07,Fulham,Everton,A,H,False
+2025/26,2026-02-07,Wolves,Chelsea,A,A,True
+2025/26,2026-02-07,Newcastle,Brentford,A,H,False
+2025/26,2026-02-08,Brighton,Crystal Palace,A,H,False
+2025/26,2026-02-08,Liverpool,Man City,A,H,False
+2025/26,2026-02-10,Chelsea,Leeds,D,H,False
+2025/26,2026-02-10,Everton,Bournemouth,A,H,False
+2025/26,2026-02-10,Tottenham,Newcastle,A,H,False
+2025/26,2026-02-10,West Ham,Man United,D,A,False
+2025/26,2026-02-11,Aston Villa,Brighton,H,H,True
+2025/26,2026-02-11,Crystal Palace,Burnley,A,H,False
+2025/26,2026-02-11,Man City,Fulham,H,H,True
+2025/26,2026-02-11,Nott'm Forest,Wolves,D,H,False
+2025/26,2026-02-11,Sunderland,Liverpool,A,A,True
+2025/26,2026-02-12,Brentford,Arsenal,D,A,False
+2025/26,2026-02-18,Wolves,Arsenal,D,A,False
+2025/26,2026-02-21,Aston Villa,Leeds,D,H,False
+2025/26,2026-02-21,Brentford,Brighton,A,H,False
+2025/26,2026-02-21,Chelsea,Burnley,D,H,False
+2025/26,2026-02-21,West Ham,Bournemouth,D,H,False
+2025/26,2026-02-21,Man City,Newcastle,H,H,True
+2025/26,2026-02-22,Crystal Palace,Wolves,H,H,True
+2025/26,2026-02-22,Nott'm Forest,Liverpool,A,A,True
+2025/26,2026-02-22,Sunderland,Fulham,A,H,False
+2025/26,2026-02-22,Tottenham,Arsenal,A,A,True
+2025/26,2026-02-23,Everton,Man United,A,A,True
+2025/26,2026-02-27,Wolves,Aston Villa,H,A,False
+2025/26,2026-02-28,Bournemouth,Sunderland,D,H,False
+2025/26,2026-02-28,Burnley,Brentford,A,A,True
+2025/26,2026-02-28,Liverpool,West Ham,H,H,True
+2025/26,2026-02-28,Newcastle,Everton,A,H,False
+2025/26,2026-02-28,Leeds,Man City,A,A,True
+2025/26,2026-03-01,Brighton,Nott'm Forest,H,H,True
+2025/26,2026-03-01,Fulham,Tottenham,H,A,False
+2025/26,2026-03-01,Man United,Crystal Palace,H,H,True
+2025/26,2026-03-01,Arsenal,Chelsea,H,H,True
+2025/26,2026-03-03,Bournemouth,Brentford,D,H,False
+2025/26,2026-03-03,Everton,Burnley,H,H,True
+2025/26,2026-03-03,Leeds,Sunderland,A,H,False
+2025/26,2026-03-03,Wolves,Liverpool,H,A,False
+2025/26,2026-03-04,Aston Villa,Chelsea,A,H,False
+2025/26,2026-03-04,Brighton,Arsenal,A,A,True
+2025/26,2026-03-04,Fulham,West Ham,A,H,False
+2025/26,2026-03-04,Man City,Nott'm Forest,D,H,False
+2025/26,2026-03-04,Newcastle,Man United,H,A,False
+2025/26,2026-03-05,Tottenham,Crystal Palace,A,H,False
+2025/26,2026-03-14,Burnley,Bournemouth,D,A,False
+2025/26,2026-03-14,Sunderland,Brighton,A,A,True
+2025/26,2026-03-14,Arsenal,Everton,H,H,True
+2025/26,2026-03-14,Chelsea,Newcastle,A,H,False
+2025/26,2026-03-14,West Ham,Man City,D,A,False
+2025/26,2026-03-15,Crystal Palace,Leeds,D,H,False
+2025/26,2026-03-15,Man United,Aston Villa,H,H,True
+2025/26,2026-03-15,Nott'm Forest,Fulham,D,H,False
+2025/26,2026-03-15,Liverpool,Tottenham,D,H,False
+2025/26,2026-03-16,Brentford,Wolves,D,H,False
+2025/26,2026-03-20,Bournemouth,Man United,D,A,False
+2025/26,2026-03-21,Brighton,Liverpool,H,A,False
+2025/26,2026-03-21,Fulham,Burnley,H,H,True
+2025/26,2026-03-21,Everton,Chelsea,H,A,False
+2025/26,2026-03-21,Leeds,Brentford,D,H,False
+2025/26,2026-03-22,Newcastle,Sunderland,A,H,False
+2025/26,2026-03-22,Aston Villa,West Ham,H,H,True
+2025/26,2026-03-22,Tottenham,Nott'm Forest,A,H,False
+2025/26,2026-04-10,West Ham,Wolves,H,H,True
+2025/26,2026-04-11,Arsenal,Bournemouth,A,H,False
+2025/26,2026-04-11,Brentford,Everton,D,A,False
+2025/26,2026-04-11,Burnley,Brighton,A,A,True
+2025/26,2026-04-11,Liverpool,Fulham,H,H,True
+2025/26,2026-04-12,Crystal Palace,Newcastle,H,A,False
+2025/26,2026-04-12,Nott'm Forest,Aston Villa,D,H,False
+2025/26,2026-04-12,Sunderland,Tottenham,H,A,False
+2025/26,2026-04-12,Chelsea,Man City,A,A,True
+2025/26,2026-04-13,Man United,Leeds,A,H,False
+2025/26,2026-04-18,Brentford,Fulham,D,H,False
+2025/26,2026-04-18,Leeds,Wolves,H,H,True
+2025/26,2026-04-18,Newcastle,Bournemouth,A,H,False
+2025/26,2026-04-18,Tottenham,Brighton,D,H,False
+2025/26,2026-04-18,Chelsea,Man United,A,A,True
+2025/26,2026-04-19,Aston Villa,Sunderland,H,H,True
+2025/26,2026-04-19,Everton,Liverpool,A,A,True
+2025/26,2026-04-19,Nott'm Forest,Burnley,H,H,True
+2025/26,2026-04-19,Man City,Arsenal,H,H,True
+2025/26,2026-04-20,Crystal Palace,West Ham,D,H,False
+2025/26,2026-04-21,Brighton,Chelsea,H,A,False
+2025/26,2026-04-22,Bournemouth,Leeds,D,H,False
+2025/26,2026-04-22,Burnley,Man City,A,A,True
+2025/26,2026-04-24,Sunderland,Nott'm Forest,A,H,False
+2025/26,2026-04-25,Fulham,Aston Villa,H,H,True
+2025/26,2026-04-25,Liverpool,Crystal Palace,H,H,True
+2025/26,2026-04-25,West Ham,Everton,H,H,True
+2025/26,2026-04-25,Wolves,Tottenham,A,A,True
+2025/26,2026-04-25,Arsenal,Newcastle,H,H,True
+2025/26,2026-04-27,Man United,Brentford,H,H,True
+2025/26,2026-05-01,Leeds,Burnley,H,H,True
+2025/26,2026-05-02,Brentford,West Ham,H,H,True
+2025/26,2026-05-02,Newcastle,Brighton,H,H,True
+2025/26,2026-05-02,Wolves,Sunderland,D,H,False
+2025/26,2026-05-02,Arsenal,Fulham,H,H,True
+2025/26,2026-05-03,Bournemouth,Crystal Palace,H,H,True
+2025/26,2026-05-03,Man United,Liverpool,H,H,True
+2025/26,2026-05-03,Aston Villa,Tottenham,A,H,False
+2025/26,2026-05-04,Chelsea,Nott'm Forest,A,A,True
+2025/26,2026-05-04,Everton,Man City,D,A,False
+2025/26,2026-05-09,Liverpool,Chelsea,D,H,False
+2025/26,2026-05-09,Brighton,Wolves,H,H,True
+2025/26,2026-05-09,Fulham,Bournemouth,A,A,True
+2025/26,2026-05-09,Sunderland,Man United,D,A,False
+2025/26,2026-05-09,Man City,Brentford,H,H,True
+2025/26,2026-05-10,Burnley,Aston Villa,D,A,False
+2025/26,2026-05-10,Crystal Palace,Everton,D,A,False
+2025/26,2026-05-10,Nott'm Forest,Newcastle,D,H,False
+2025/26,2026-05-10,West Ham,Arsenal,A,A,True
+2025/26,2026-05-11,Tottenham,Leeds,D,H,False
+2025/26,2026-05-13,Man City,Crystal Palace,H,H,True
+2025/26,2026-05-15,Aston Villa,Liverpool,H,A,False
+2025/26,2026-05-17,Man United,Nott'm Forest,H,H,True
+2025/26,2026-05-17,Brentford,Crystal Palace,D,H,False
+2025/26,2026-05-17,Everton,Sunderland,A,H,False
+2025/26,2026-05-17,Leeds,Brighton,H,A,False
+2025/26,2026-05-17,Wolves,Fulham,D,H,False
+2025/26,2026-05-17,Newcastle,West Ham,H,H,True
+2025/26,2026-05-18,Arsenal,Burnley,H,H,True
+2025/26,2026-05-19,Bournemouth,Man City,D,A,False
+2025/26,2026-05-19,Chelsea,Tottenham,H,H,True
+2025/26,2026-05-24,Brighton,Man United,A,H,False
+2025/26,2026-05-24,Burnley,Wolves,D,H,False
+2025/26,2026-05-24,Crystal Palace,Arsenal,A,A,True
+2025/26,2026-05-24,Fulham,Newcastle,H,A,False
+2025/26,2026-05-24,Liverpool,Brentford,D,H,False
+2025/26,2026-05-24,Man City,Aston Villa,A,H,False
+2025/26,2026-05-24,Nott'm Forest,Bournemouth,D,H,False
+2025/26,2026-05-24,Sunderland,Chelsea,H,A,False
+2025/26,2026-05-24,Tottenham,Everton,H,H,True
+2025/26,2026-05-24,West Ham,Leeds,H,H,True
